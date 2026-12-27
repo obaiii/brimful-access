@@ -1,0 +1,14 @@
+{
+  "name": "Brimful — Autism Funding & Care Hub",
+  "short_name": "Brimful",
+  "description": "Every dollar meant for your child, used for your child. Ontario-first OAP & SSAH funding runway tracker.",
+  "start_url": "https://lucem-mac-mini-server.tailbd9f6c.ts.net:10000/brimful/",
+  "display": "standalone",
+  "background_color": "#FAF3EA",
+  "theme_color": "#B84A27",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
